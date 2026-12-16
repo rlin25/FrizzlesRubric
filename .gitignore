@@ -8,3 +8,10 @@ webapp/node_modules/.cache/default-development/3.pack
 *.pyc
 experts/orchestrator_1_0_prompt_evaluation/venv/
 experts/orchestrator_1_0_prompt_evaluation/__pycache__/
+
+# Dependencies and build output (never commit these)
+node_modules/
+**/venv/
+**/.venv/
+__pycache__/
+*.py[cod]

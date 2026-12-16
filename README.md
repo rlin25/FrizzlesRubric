@@ -1,5 +1,7 @@
 # Frizzle's Rubric
 
+> **Status:** hackathon build (May 2025). The AWS deployment is no longer running; see [Test Out Frizzle's Rubric](#test-out-frizzles-rubric).
+
 Frizzle's Rubric is a modular, extensible system for automated evaluation of AI prompts. It combines a suite of expert models, an orchestrator, and a modern web interface to provide instant, multi-metric feedback on prompt quality. The system is designed for both research and practical use in prompt engineering, LLM evaluation, and developer education.
 
 ---
@@ -86,7 +88,7 @@ The webapp is a modern React application (MUI, react-beautiful-dnd) for interact
 
 ## Test Out Frizzle's Rubric
 
-Frizzle's Rubric is running live at: **[www.frizzlesrubric.net](https://www.frizzlesrubric.net)**
+> **Status:** Frizzle's Rubric was a hackathon build from May 2025. Its AWS deployment has been shut down, so www.frizzlesrubric.net is no longer running. The code and design docs are kept here as a record. The notes below describe how the live version worked.
 
 - **Try it out:** Enter your own prompt or drag and drop one of the example prompts into the input area.
 - **Interactive UI:** Each expert is represented by an icon. Mouse over any expert icon to see a tooltip describing what metric it evaluates (e.g., Clarity, Documentation, Structure, etc.).
@@ -182,7 +184,7 @@ See each expert's and orchestrator's source for full details.
 
 ## AWS Architecture
 
-Frizzle's Rubric is deployed on AWS using a secure, production-grade VPC architecture:
+Frizzle's Rubric was deployed on AWS (now shut down) using a secure, production-grade VPC architecture:
 
 **Key Points:**
 
